@@ -1,5 +1,5 @@
 const Desculpas = [
-    "Meu gato comeu meu mouse.",
+    "Meu gato comeu meu mouse."
     "Minha mãe não pagou a energia."
 ]
 
